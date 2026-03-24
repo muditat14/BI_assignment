@@ -1,0 +1,11 @@
+Zopper BI Internship Assignment
+
+For this assignment, I worked with two datasets i.e., policy sales data and claims data.
+Firstly,I prepared the data using Python libraries pandas and numpy. This helped in making the data clean and is ready to use for analysis.
+After that I used Microsoft Power BI to create a dashboard to show the major business numbers and relationships between data. for example-
+- Total premium collected from policies
+- Total claim amount to be paid
+- Premium collected based on policy tenure
+- Trend of claim amounts over time
+These visuals help in quickly understanding how much premium the company is collecting and how the claims are changing over the year 2025 and 2026. It also shows which policy tenure contributes more to the premium.
+I have also answered some of the basic queries about the data which can be asked, saved in the text folder (sql.queies.txt).

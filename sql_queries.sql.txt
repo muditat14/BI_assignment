@@ -1,0 +1,29 @@
+QUES-1 Total premium collected:
+SELECT SUM(Premium) as Total_Premium
+FROM policy_sales_data;
+
+
+QUES-2 Total claim amount:
+SELECT SUM(Claim_Amount) as Total_Claims
+FROM claims_data;
+
+
+QUES-3 Premium collected by policy tenure:
+SELECT Policy_Tenure, SUM(Premium) as Total_Premium
+FROM policy_sales_data
+GROUP BY Policy_Tenure
+ORDER BY Policy_Tenure;
+
+
+QUES-4 Claims trend over time:
+SELECT YEAR(Claim_Date) as Year, SUM(Claim_Amount) as Total_Claims
+FROM claims_data
+GROUP BY YEAR(Claim_Date)
+ORDER BY Year;
+
+
+QUES-5 Join policies with claims:
+SELECT p.Vehicle_ID, p.Premium, c.Claim_Amount
+FROM policy_sales_data p
+LEFT JOIN claims_data c
+ON p.Vehicle_ID = c.Vehicle_ID;
