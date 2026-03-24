@@ -1,5 +1,4 @@
-Zopper BI Internship Assignment
-
+ PROJECT EXPLAINATION
 For this assignment, I worked with two datasets i.e., policy sales data and claims data.
 Firstly,I prepared the data using Python libraries pandas and numpy. This helped in making the data clean and is ready to use for analysis.
 After that I used Microsoft Power BI to create a dashboard to show the major business numbers and relationships between data. for example-
